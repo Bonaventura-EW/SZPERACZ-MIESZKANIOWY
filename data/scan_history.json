@@ -1,292 +1,6 @@
 {
-  "total_scans": 219,
+  "total_scans": 232,
   "scans": [
-    {
-      "timestamp": "2026-09-30T13:32:02Z",
-      "timestamp_local": "2026-09-30 13:32:02",
-      "status": "success",
-      "duration_seconds": 112,
-      "listings_total": 759,
-      "listings_new": 49,
-      "listings_removed": 61,
-      "scan_number": 170,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 759,
-          "listings_new": 49,
-          "listings_removed": 61,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
-    {
-      "timestamp": "2026-10-01T14:21:46Z",
-      "timestamp_local": "2026-10-01 14:21:46",
-      "status": "success",
-      "duration_seconds": 111,
-      "listings_total": 766,
-      "listings_new": 71,
-      "listings_removed": 51,
-      "scan_number": 171,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 766,
-          "listings_new": 71,
-          "listings_removed": 51,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
-    {
-      "timestamp": "2026-10-02T13:44:04Z",
-      "timestamp_local": "2026-10-02 13:44:04",
-      "status": "success",
-      "duration_seconds": 106,
-      "listings_total": 763,
-      "listings_new": 69,
-      "listings_removed": 64,
-      "scan_number": 172,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 763,
-          "listings_new": 69,
-          "listings_removed": 64,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
-    {
-      "timestamp": "2026-10-03T12:24:07Z",
-      "timestamp_local": "2026-10-03 12:24:07",
-      "status": "success",
-      "duration_seconds": 129,
-      "listings_total": 780,
-      "listings_new": 37,
-      "listings_removed": 65,
-      "scan_number": 173,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 780,
-          "listings_new": 37,
-          "listings_removed": 65,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
-    {
-      "timestamp": "2026-10-04T13:06:41Z",
-      "timestamp_local": "2026-10-04 13:06:41",
-      "status": "success",
-      "duration_seconds": 110,
-      "listings_total": 783,
-      "listings_new": 47,
-      "listings_removed": 30,
-      "scan_number": 174,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 783,
-          "listings_new": 47,
-          "listings_removed": 30,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
-    {
-      "timestamp": "2026-10-05T15:47:32Z",
-      "timestamp_local": "2026-10-05 15:47:32",
-      "status": "success",
-      "duration_seconds": 118,
-      "listings_total": 776,
-      "listings_new": 56,
-      "listings_removed": 42,
-      "scan_number": 175,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 776,
-          "listings_new": 56,
-          "listings_removed": 42,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
-    {
-      "timestamp": "2026-10-06T14:04:31Z",
-      "timestamp_local": "2026-10-06 14:04:31",
-      "status": "success",
-      "duration_seconds": 113,
-      "listings_total": 769,
-      "listings_new": 32,
-      "listings_removed": 59,
-      "scan_number": 176,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 769,
-          "listings_new": 32,
-          "listings_removed": 59,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
-    {
-      "timestamp": "2026-10-07T14:21:53Z",
-      "timestamp_local": "2026-10-07 14:21:53",
-      "status": "success",
-      "duration_seconds": 107,
-      "listings_total": 769,
-      "listings_new": 38,
-      "listings_removed": 41,
-      "scan_number": 177,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 769,
-          "listings_new": 38,
-          "listings_removed": 41,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
-    {
-      "timestamp": "2026-10-08T14:29:34Z",
-      "timestamp_local": "2026-10-08 14:29:34",
-      "status": "success",
-      "duration_seconds": 100,
-      "listings_total": 763,
-      "listings_new": 38,
-      "listings_removed": 49,
-      "scan_number": 178,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 763,
-          "listings_new": 38,
-          "listings_removed": 49,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
-    {
-      "timestamp": "2026-10-09T14:16:33Z",
-      "timestamp_local": "2026-10-09 14:16:33",
-      "status": "success",
-      "duration_seconds": 140,
-      "listings_total": 767,
-      "listings_new": 43,
-      "listings_removed": 38,
-      "scan_number": 179,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 767,
-          "listings_new": 43,
-          "listings_removed": 38,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
-    {
-      "timestamp": "2026-10-10T13:29:24Z",
-      "timestamp_local": "2026-10-10 13:29:24",
-      "status": "success",
-      "duration_seconds": 113,
-      "listings_total": 776,
-      "listings_new": 34,
-      "listings_removed": 43,
-      "scan_number": 180,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 776,
-          "listings_new": 34,
-          "listings_removed": 43,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
-    {
-      "timestamp": "2026-10-11T13:53:37Z",
-      "timestamp_local": "2026-10-11 13:53:37",
-      "status": "success",
-      "duration_seconds": 168,
-      "listings_total": 775,
-      "listings_new": 41,
-      "listings_removed": 28,
-      "scan_number": 181,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 775,
-          "listings_new": 41,
-          "listings_removed": 28,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
-    {
-      "timestamp": "2026-10-12T16:38:17Z",
-      "timestamp_local": "2026-10-12 16:38:17",
-      "status": "success",
-      "duration_seconds": 264,
-      "listings_total": 776,
-      "listings_new": 38,
-      "listings_removed": 38,
-      "scan_number": 182,
-      "profiles": [
-        {
-          "key": "mieszkania_lublin",
-          "label": "Mieszkania na wynajem — Lublin",
-          "listings_total": 776,
-          "listings_new": 38,
-          "listings_removed": 38,
-          "crosscheck": "passed"
-        }
-      ],
-      "error": null,
-      "warning": null
-    },
     {
       "timestamp": "2026-10-13T14:54:55Z",
       "timestamp_local": "2026-10-13 14:54:55",
@@ -1095,6 +809,299 @@
           "listings_total": 624,
           "listings_new": 28,
           "listings_removed": 29,
+          "crosscheck": "passed"
+        }
+      ],
+      "error": null,
+      "warning": null
+    },
+    {
+      "timestamp": "2026-11-18T16:19:35Z",
+      "timestamp_local": "2026-11-18 16:19:35",
+      "status": "success",
+      "duration_seconds": 87,
+      "listings_total": 603,
+      "listings_new": 17,
+      "listings_removed": 21,
+      "scan_number": 220,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 603,
+          "listings_new": 17,
+          "listings_removed": 21,
+          "crosscheck": "passed"
+        }
+      ],
+      "error": null,
+      "warning": null
+    },
+    {
+      "timestamp": "2026-11-19T16:28:11Z",
+      "timestamp_local": "2026-11-19 16:28:11",
+      "status": "success",
+      "duration_seconds": 88,
+      "listings_total": 615,
+      "listings_new": 26,
+      "listings_removed": 34,
+      "scan_number": 221,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 615,
+          "listings_new": 26,
+          "listings_removed": 34,
+          "crosscheck": "passed"
+        }
+      ],
+      "error": null,
+      "warning": null
+    },
+    {
+      "timestamp": "2026-11-20T15:59:21Z",
+      "timestamp_local": "2026-11-20 15:59:21",
+      "status": "success",
+      "duration_seconds": 97,
+      "listings_total": 606,
+      "listings_new": 16,
+      "listings_removed": 17,
+      "scan_number": 222,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 606,
+          "listings_new": 16,
+          "listings_removed": 17,
+          "crosscheck": "passed"
+        }
+      ],
+      "error": null,
+      "warning": null
+    },
+    {
+      "timestamp": "2026-11-21T15:12:56Z",
+      "timestamp_local": "2026-11-21 15:12:56",
+      "status": "success",
+      "duration_seconds": 91,
+      "listings_total": 599,
+      "listings_new": 13,
+      "listings_removed": 26,
+      "scan_number": 223,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 599,
+          "listings_new": 13,
+          "listings_removed": 26,
+          "crosscheck": "passed"
+        }
+      ],
+      "error": null,
+      "warning": null
+    },
+    {
+      "timestamp": "2026-11-22T15:10:29Z",
+      "timestamp_local": "2026-11-22 15:10:29",
+      "status": "success",
+      "duration_seconds": 125,
+      "listings_total": 590,
+      "listings_new": 18,
+      "listings_removed": 20,
+      "scan_number": 224,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 590,
+          "listings_new": 18,
+          "listings_removed": 20,
+          "crosscheck": "passed"
+        }
+      ],
+      "error": null,
+      "warning": null
+    },
+    {
+      "timestamp": "2026-11-23T19:07:26Z",
+      "timestamp_local": "2026-11-23 19:07:26",
+      "status": "success",
+      "duration_seconds": 166,
+      "listings_total": 606,
+      "listings_new": 36,
+      "listings_removed": 22,
+      "scan_number": 225,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 606,
+          "listings_new": 36,
+          "listings_removed": 22,
+          "crosscheck": "passed"
+        }
+      ],
+      "error": null,
+      "warning": null
+    },
+    {
+      "timestamp": "2026-11-24T18:46:01Z",
+      "timestamp_local": "2026-11-24 18:46:01",
+      "status": "success",
+      "duration_seconds": 95,
+      "listings_total": 601,
+      "listings_new": 18,
+      "listings_removed": 23,
+      "scan_number": 226,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 601,
+          "listings_new": 18,
+          "listings_removed": 23,
+          "crosscheck": "passed"
+        }
+      ],
+      "error": null,
+      "warning": null
+    },
+    {
+      "timestamp": "2026-11-25T17:53:33Z",
+      "timestamp_local": "2026-11-25 17:53:33",
+      "status": "success",
+      "duration_seconds": 112,
+      "listings_total": 611,
+      "listings_new": 17,
+      "listings_removed": 18,
+      "scan_number": 227,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 611,
+          "listings_new": 17,
+          "listings_removed": 18,
+          "crosscheck": "passed"
+        }
+      ],
+      "error": null,
+      "warning": null
+    },
+    {
+      "timestamp": "2026-11-26T17:38:17Z",
+      "timestamp_local": "2026-11-26 17:38:17",
+      "status": "success",
+      "duration_seconds": 114,
+      "listings_total": 515,
+      "listings_new": 14,
+      "listings_removed": 13,
+      "scan_number": 228,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 515,
+          "listings_new": 14,
+          "listings_removed": 13,
+          "crosscheck": "passed"
+        }
+      ],
+      "error": null,
+      "warning": null
+    },
+    {
+      "timestamp": "2026-11-27T17:21:10Z",
+      "timestamp_local": "2026-11-27 17:21:10",
+      "status": "partial_scan",
+      "duration_seconds": 111,
+      "listings_total": 422,
+      "listings_new": 22,
+      "listings_removed": 63,
+      "scan_number": 229,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 422,
+          "listings_new": 22,
+          "listings_removed": 63,
+          "crosscheck": "passed",
+          "partial_scan_warning": {
+            "missing_this_scan": 163,
+            "base_count": 626,
+            "scanned_count": 422,
+            "missing_ratio": 0.26,
+            "message": "163 z 626 ofert (26.0%) zniknęło w jednym scanie — prawdopodobnie niepełny scrape OLX, nie realny odpływ"
+          }
+        }
+      ],
+      "error": null,
+      "warning": "[mieszkania_lublin] 163 z 626 ofert (26.0%) zniknęło w jednym scanie — prawdopodobnie niepełny scrape OLX, nie realny odpływ"
+    },
+    {
+      "timestamp": "2026-11-28T16:04:28Z",
+      "timestamp_local": "2026-11-28 16:04:28",
+      "status": "success",
+      "duration_seconds": 114,
+      "listings_total": 449,
+      "listings_new": 19,
+      "listings_removed": 108,
+      "scan_number": 230,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 449,
+          "listings_new": 19,
+          "listings_removed": 108,
+          "crosscheck": "passed"
+        }
+      ],
+      "error": null,
+      "warning": null
+    },
+    {
+      "timestamp": "2026-11-29T16:07:24Z",
+      "timestamp_local": "2026-11-29 16:07:24",
+      "status": "success",
+      "duration_seconds": 118,
+      "listings_total": 484,
+      "listings_new": 48,
+      "listings_removed": 23,
+      "scan_number": 231,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 484,
+          "listings_new": 48,
+          "listings_removed": 23,
+          "crosscheck": "passed"
+        }
+      ],
+      "error": null,
+      "warning": null
+    },
+    {
+      "timestamp": "2026-11-30T20:05:30Z",
+      "timestamp_local": "2026-11-30 20:05:30",
+      "status": "success",
+      "duration_seconds": 91,
+      "listings_total": 592,
+      "listings_new": 126,
+      "listings_removed": 14,
+      "scan_number": 232,
+      "profiles": [
+        {
+          "key": "mieszkania_lublin",
+          "label": "Mieszkania na wynajem — Lublin",
+          "listings_total": 592,
+          "listings_new": 126,
+          "listings_removed": 14,
           "crosscheck": "passed"
         }
       ],
