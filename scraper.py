@@ -1003,20 +1003,24 @@ def generate_dashboard_json(scan_results, scan_timestamp):
         # ── daily_counts ──
         today_entry = next((d for d in dc if d["date"] == today), None)
         if today_entry:
-            if result["count"] >= today_entry["count"]:
-                today_entry["count"]               = result["count"]
-                today_entry["timestamp"]           = now_str
-                today_entry["median_price"]        = median_price
-                today_entry["promoted_count"]      = promo_count
-                today_entry["promoted_percentage"] = promo_pct
-                today_entry["price_distribution"]  = price_dist
-                prev_added   = today_entry.get("added") or 0
-                prev_removed = today_entry.get("removed") or 0
-                if flow_added is not None:
-                    today_entry["added"]   = prev_added + flow_added
-                    today_entry["removed"] = prev_removed + flow_removed
-                if len(dc) >= 2:
-                    today_entry["change"] = result["count"] - dc[-2]["count"]
+            # Drugi (i kolejny) scan tego samego dnia zawsze aktualizuje wpis dnia —
+            # nawet gdy znalazł mniej ogłoszeń niż poprzedni scan (normalna fluktuacja
+            # OLX, nie błąd). Ochronę przed prawdziwym scanem błędnym/częściowym daje
+            # już `is_scraper_error`/`skip_daily_update` wyżej, więc porównanie liczb
+            # tutaj było redundantne i po cichu gubiło flow drugiego scanu.
+            today_entry["count"]               = result["count"]
+            today_entry["timestamp"]           = now_str
+            today_entry["median_price"]        = median_price
+            today_entry["promoted_count"]      = promo_count
+            today_entry["promoted_percentage"] = promo_pct
+            today_entry["price_distribution"]  = price_dist
+            prev_added   = today_entry.get("added") or 0
+            prev_removed = today_entry.get("removed") or 0
+            if flow_added is not None:
+                today_entry["added"]   = prev_added + flow_added
+                today_entry["removed"] = prev_removed + flow_removed
+            if len(dc) >= 2:
+                today_entry["change"] = result["count"] - dc[-2]["count"]
         else:
             prev_c = dc[-1]["count"] if dc else None
             ch     = result["count"] - prev_c if prev_c is not None else 0

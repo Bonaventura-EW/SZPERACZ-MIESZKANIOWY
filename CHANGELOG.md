@@ -4,6 +4,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/pl/1.0.0/)
 
 ## [Unreleased]
 
+### 🐛 Fix: Drugi scan tego samego dnia z mniejszą liczbą ogłoszeń nie gubi już flow
+- `scraper.py::generate_dashboard_json()`: aktualizacja istniejącego wpisu `daily_counts` dla dzisiejszej daty była warunkowa (`result["count"] >= today_entry["count"]`) — drugi scan tego samego dnia z mniejszą liczbą ogłoszeń niż pierwszy (normalna fluktuacja OLX przy opóźnionym cronie/backup scanie, nie błąd) po cichu pomijał całą aktualizację (`count`, `median_price`, `promoted_count`, `price_distribution`, `added`/`removed`) — jego flow przepadał bezpowrotnie, bo wpis dnia już istniał.
+- Ochronę przed prawdziwym scanem błędnym/częściowym zapewnia już osobna flaga `is_scraper_error`/`skip_daily_update` wcześniej w funkcji — porównanie liczb w bloku `daily_counts` było redundantne. Usunięte: wpis dnia = stan ostatniego scanu, `added`/`removed` nadal sumowane (nie nadpisywane) między scanami tego samego dnia.
+- Propagacja z repo-brata `Bonaventura-EW/SZPERACZ` (manifest `2026-12-12-same-day-rescan-update`, issue #9).
+
 ### 📊 Feature: Histogram cen — stała siatka kubełków w danych, próg i oś w prezentacji
 - `scraper.py::build_price_distribution()` liczyła dynamiczny, „ładny" krok (~14 kubełków między min i max ceną *dnia*, zaokrąglony do {1,2,2.5,5,10}×10^n). Pojedyncza droga oferta rozciągała zakres, a różne dni miały różną siatkę kubełków — suwak dnia na histogramie „💰 ROZKŁAD CEN" (`docs/index.html`) przestawiał oś przy każdym przeciągnięciu.
 - Nowy `PRICE_DIST_STEP = 100` (zł) — zamiast dynamicznego kroku, scraper zapisuje teraz WYŁĄCZNIE niepuste kubełki `[from, from+100)` na siatce wyrównanej do zera, bez progu i bez dopełniania zer. Pełny zakres cen zostaje w danych, więc próg/krok prezentacji można zmienić bez przeliczania historii.
