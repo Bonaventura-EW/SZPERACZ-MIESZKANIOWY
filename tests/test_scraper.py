@@ -99,3 +99,45 @@ def test_price_distribution_boundary_multiples():
     listings = [{"price": p} for p in [1000, 2000, 3000, 4000, 5000]]
     out = scraper.build_price_distribution(listings)
     assert sum(b["count"] for b in out) == 5
+
+
+# ── generate_dashboard_json: drugi scan tego samego dnia ────────────────────
+def _scan_result(listing_ids, crosscheck="ok"):
+    return {
+        "count": len(listing_ids),
+        "header_count": len(listing_ids),
+        "crosscheck": crosscheck,
+        "listings": [
+            {
+                "listing_id": lid, "id": lid, "title": f"Mieszkanie {lid}",
+                "price": 2000, "price_text": "2000 zł", "url": f"https://olx.pl/d/oferta/{lid}",
+                "date_text": "", "image_url": "", "is_promoted": False,
+            }
+            for lid in listing_ids
+        ],
+    }
+
+def test_second_same_day_scan_with_fewer_listings_keeps_flow(tmp_path, monkeypatch):
+    # Regresja: drugi scan tego samego dnia z MNIEJSZĄ liczbą ogłoszeń (fluktuacja
+    # OLX, nie błąd) musi nadal zaktualizować wpis dnia i zsumować added/removed —
+    # nie zostać po cichu pominięty przez porównanie count >= today_entry["count"].
+    monkeypatch.setattr(scraper, "JSON_PATH", str(tmp_path / "dashboard_data.json"))
+    ts = datetime(2026, 12, 12, 9, 0, 0)
+
+    first = scraper.generate_dashboard_json(
+        {"mieszkania_lublin": _scan_result(["1", "2", "3", "4", "5"])}, ts
+    )
+    assert first["mieszkania_lublin"]["listings_total"] == 5
+
+    ts2 = datetime(2026, 12, 12, 15, 0, 0)
+    second = scraper.generate_dashboard_json(
+        {"mieszkania_lublin": _scan_result(["1", "2", "6"])}, ts2
+    )
+    assert second["mieszkania_lublin"]["listings_total"] == 3
+
+    data  = scraper.load_existing_json()
+    today = data["profiles"]["mieszkania_lublin"]["daily_counts"][-1]
+    assert today["count"] == 3
+    assert today["added"] == 1  # "6" jest nowe w drugim scanie
+    # flow drugiego scanu NIE przepadł — wpis odzwierciedla ostatni scan dnia
+    assert today["timestamp"] == ts2.strftime("%Y-%m-%d %H:%M:%S")
