@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-15T03:24:35Z",
-  "total_listings": 624,
+  "last_updated": "2026-12-22T14:52:44Z",
+  "total_listings": 571,
   "scans": [
     {
-      "date": "2026-12-15",
-      "timestamp": "2026-12-15T03:24:35Z",
-      "total_listings": 624,
-      "added": 0,
-      "removed": 24
+      "date": "2026-12-22",
+      "timestamp": "2026-12-22T14:52:44Z",
+      "total_listings": 571,
+      "added": 16,
+      "removed": 2
     },
     {
-      "date": "2026-12-15",
-      "timestamp": "2026-12-15T02:58:47Z",
-      "total_listings": 624,
-      "added": 26,
-      "removed": 1
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T16:45:14Z",
+      "total_listings": 573,
+      "added": 5,
+      "removed": 20
     },
     {
-      "date": "2026-12-14",
-      "timestamp": "2026-12-14T02:16:23Z",
-      "total_listings": 622,
-      "added": 0,
-      "removed": 31
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T13:52:22Z",
+      "total_listings": 572,
+      "added": 15,
+      "removed": 11
     }
   ]
 }
