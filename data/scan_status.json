@@ -1,19 +1,19 @@
 {
   "status": "success",
-  "timestamp": "2026-12-28T17:37:32Z",
-  "timestamp_local": "2026-12-28 17:37:32",
-  "duration_seconds": 87,
-  "listings_total": 529,
-  "listings_new": 3,
-  "listings_removed": 17,
-  "scan_number": 267,
+  "timestamp": "2026-12-29T15:41:48Z",
+  "timestamp_local": "2026-12-29 15:41:48",
+  "duration_seconds": 77,
+  "listings_total": 536,
+  "listings_new": 20,
+  "listings_removed": 6,
+  "scan_number": 268,
   "profiles": [
     {
       "key": "mieszkania_lublin",
       "label": "Mieszkania na wynajem — Lublin",
-      "listings_total": 529,
-      "listings_new": 3,
-      "listings_removed": 17,
+      "listings_total": 536,
+      "listings_new": 20,
+      "listings_removed": 6,
       "crosscheck": "passed"
     }
   ],
