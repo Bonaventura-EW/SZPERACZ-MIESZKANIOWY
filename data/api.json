@@ -1,7 +1,14 @@
 {
-  "last_updated": "2026-12-30T14:57:14Z",
+  "last_updated": "2026-12-31T15:10:26Z",
   "total_listings": 528,
   "scans": [
+    {
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T15:10:26Z",
+      "total_listings": 528,
+      "added": 19,
+      "removed": 30
+    },
     {
       "date": "2026-12-30",
       "timestamp": "2026-12-30T14:57:14Z",
@@ -15,13 +22,6 @@
       "total_listings": 536,
       "added": 20,
       "removed": 6
-    },
-    {
-      "date": "2026-12-28",
-      "timestamp": "2026-12-28T17:37:32Z",
-      "total_listings": 529,
-      "added": 3,
-      "removed": 17
     }
   ]
 }
